@@ -78,8 +78,8 @@ RemoteCli
 *.crash
 *.dSYM/
 
-# Archives (keep the original SDK archives)
-# *.zip
+# Archives - too large for GitHub (keep locally only)
+*.zip
 
 # Documentation PDFs (already in repo, keep them)
 # *.pdf
